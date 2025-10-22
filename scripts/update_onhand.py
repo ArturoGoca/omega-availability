@@ -10,7 +10,7 @@ from datetime import datetime
 # =======================
 SHARE = r"\\mxtolp-fs01\global\materiales\RPT\OnHand for OMEGA.csv"   # origen (Noetix)
 LOCAL_DIR = r"C:\omega\imports"
-LOCAL = os.path.join(LOCAL_DIR, "RPT_OnHand.csv")
+LOCAL = os.path.join(LOCAL_DIR, "OnHand for OMEGA.csv")
 LOG_DIR = r"C:\omega\logs"
 LOG = os.path.join(LOG_DIR, f"onhand_{datetime.now():%Y-%m-%d}.log")
 
